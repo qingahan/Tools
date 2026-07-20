@@ -1,24 +1,24 @@
-rules:
+payload:
   # Plasma 核心服务
-  - DOMAIN-SUFFIX,plasma.org,代理节点
+  - DOMAIN-SUFFIX,plasma.org
 
   # Plasma 旧域名、邮件及潜在兼容服务
-  - DOMAIN-SUFFIX,plasma.to,代理节点
+  - DOMAIN-SUFFIX,plasma.to
 
   # 官方下载、邀请和深度链接
-  - DOMAIN,plasmaone.onelink.me,代理节点
+  - DOMAIN,plasmaone.onelink.me
 
   # 登录、钱包及密钥管理
-  - DOMAIN-SUFFIX,privy.io,代理节点
+  - DOMAIN-SUFFIX,privy.io
 
   # KYC 身份和人脸验证
-  - DOMAIN-SUFFIX,sumsub.com,代理节点
+  - DOMAIN-SUFFIX,sumsub.com
 
   # 银行账户、法币入金和出金
-  - DOMAIN-SUFFIX,bridge.xyz,代理节点
+  - DOMAIN-SUFFIX,bridge.xyz
 
   # Plasma One 卡片服务
-  - DOMAIN-SUFFIX,rain.xyz,代理节点
+  - DOMAIN-SUFFIX,rain.xyz
 
   # 币种兑换和 Swap
-  - DOMAIN-SUFFIX,0x.org,代理节点
+  - DOMAIN-SUFFIX,0x.org
