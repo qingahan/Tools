@@ -1,9 +1,8 @@
 payload:
-  # Plasma 核心服务
+  # Plasma 官方服务
   - DOMAIN-SUFFIX,plasma.org
-
-  # Plasma 旧域名、邮件及潜在兼容服务
   - DOMAIN-SUFFIX,plasma.to
+  - DOMAIN-SUFFIX,plasma-one.tech
 
   # 官方下载、邀请和深度链接
   - DOMAIN,plasmaone.onelink.me
