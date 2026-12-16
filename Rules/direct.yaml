@@ -15,3 +15,6 @@ payload:
   - PROCESS-NAME,PddWorkbench.exe
   - PROCESS-NAME,小红书打印组件.exe
   - PROCESS-NAME,快语客服工作台.exe
+  - DOMAIN-SUFFIX,pinduoduo.net
+  - DOMAIN-SUFFIX,yangkeduo.com
+  - DOMAIN-SUFFIX,pddugc.com
