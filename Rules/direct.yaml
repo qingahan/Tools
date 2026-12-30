@@ -18,3 +18,5 @@ payload:
   - DOMAIN-SUFFIX,pinduoduo.net
   - DOMAIN-SUFFIX,yangkeduo.com
   - DOMAIN-SUFFIX,pddugc.com
+  - DOMAIN-SUFFIX,pinduoduo.com,DIRECT
+  - DOMAIN-SUFFIX,pddpic.com,DIRECT
